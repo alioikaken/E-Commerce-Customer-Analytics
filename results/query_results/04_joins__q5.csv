@@ -1,0 +1,16 @@
+return_id,return_date,product_name,quantity,reason,status,refund_amount
+80,2026-11-30,Робот-пылесос Xiaomi S20,1,Не соответствует описанию,approved,101992.00
+81,2026-11-27,Электрочайник Bosch,1,Не соответствует описанию,approved,22990.00
+79,2026-11-26,Samsung Galaxy A56,1,Передумал,approved,189990.00
+78,2026-11-16,Чехол силиконовый,1,Не подошёл товар,approved,4990.00
+77,2026-11-12,HP Pavilion 14,1,Не подошёл товар,approved,319990.00
+76,2026-11-01,Мышь Logitech MX Master 3S,1,Передумал,approved,44991.00
+75,2026-10-25,AirPods 4,1,Не соответствует описанию,approved,74990.00
+74,2026-10-17,Мышь Logitech MX Master 3S,1,Повреждён при доставке,approved,49990.00
+71,2026-09-20,Xiaomi Smart Band 9,1,Передумал,approved,19380.00
+72,2026-09-19,iPad Air 11,1,Не подошёл товар,approved,334990.00
+73,2026-09-17,Пылесос Dyson V12,1,Не соответствует описанию,rejected,0.00
+70,2026-09-13,"LG 55"" OLED",1,Не подошёл товар,rejected,0.00
+69,2026-09-01,Samsung Galaxy A56,1,Не соответствует описанию,approved,181905.00
+68,2026-08-30,ASUS ROG Strix G16,1,Не подошёл товар,approved,729990.00
+67,2026-08-24,Huawei Watch GT 5,1,Передумал,approved,99990.00

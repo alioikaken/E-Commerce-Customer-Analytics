@@ -1,0 +1,11 @@
+customer_id,first_name,last_name,email,registration_date
+1,Инкар,Бекмухамбетова,inkar.bekmukhambetova1@example.com,2025-03-28
+2,Томирис,Нурланова,tomiris.nurlanova2@example.com,2025-04-27
+3,Артём,Есенов,artem.esenov3@example.com,2025-02-14
+4,Камила,Ермекова,kamila.ermekova4@example.com,2026-10-23
+5,Арман,Есенов,arman.esenov5@example.com,2026-07-07
+6,Алия,Бекмухамбетова,aliya.bekmukhambetova6@example.com,2025-09-28
+7,Дмитрий,Касымов,dmitriy.kasymov7@example.com,2026-04-26
+8,Ерлан,Ким,erlan.kim8@example.com,2026-04-30
+9,Тимур,Ибраев,timur.ibraev9@example.com,2025-11-01
+10,Нурлан,Сейтқали,nurlan.seytqali10@example.com,2026-02-08

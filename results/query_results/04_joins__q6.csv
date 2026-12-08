@@ -1,0 +1,9 @@
+coupon_code,discount_name,discount_type,discount_value,times_used
+WELCOME10,Приветственная скидка 10%,percent,10.00,160
+FRIEND5000,Скидка для постоянных,fixed,5000.00,58
+NAURYZ26,Наурыз 2026,percent,12.00,44
+SCHOOL26,Back to School 2026,fixed,20000.00,29
+BLACK25,Чёрная пятница 2025,percent,15.00,24
+BLACK26,Чёрная пятница 2026,percent,15.00,23
+SCHOOL25,Back to School 2025,fixed,15000.00,22
+NAURYZ25,Наурыз 2025,percent,12.00,12

@@ -1,0 +1,5 @@
+status,orders_cnt,amount
+delivered,1458,416185730.00
+cancelled,116,39273256.00
+processing,16,4499852.00
+shipped,15,3739532.00
